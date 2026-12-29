@@ -1,0 +1,116 @@
+{
+  "username": "devgiabao",
+  "shortName": "LIEN BAO",
+  "fullName": "Lien Gia Bao",
+  "role": "AI, Cybersecurity, Game & Web Developer",
+  "location": "Ho Chi Minh City, Vietnam",
+  "photo": "IMG_7262 4x6.jpg",
+  "about": [
+    {
+      "message": "feat: building VN Law RAG with hybrid retrieval",
+      "date": "today"
+    },
+    {
+      "message": "learn: AI / ML, competitive programming & web dev",
+      "date": "this week"
+    },
+    {
+      "message": "ship: fitus-ggcalendar & personal portfolio site",
+      "date": "last month"
+    },
+    {
+      "message": "init: started coding and opened GitHub profile",
+      "date": "2022"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "TensorFlow", "icon": "tensorflow" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Vue.js", "icon": "vuedotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Unity", "icon": "unity" },
+    { "name": "Unreal", "icon": "unrealengine" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "OpenCV", "icon": "opencv" }
+  ],
+  "projects": [
+    {
+      "name": "website",
+      "url": "https://github.com/devgiabao/website",
+      "description": "Management & player profile web platform built with Laravel.",
+      "language": "PHP",
+      "tags": ["Laravel", "Web", "Full Stack"]
+    },
+    {
+      "name": "fitus-ggcalendar",
+      "url": "https://github.com/devgiabao/fitus-ggcalendar",
+      "description": "Google Calendar schedule sync tool for FIT@HCMUS students.",
+      "language": "JavaScript",
+      "tags": ["Calendar", "Automation", "HCMUS"]
+    },
+    {
+      "name": "demopage",
+      "url": "https://github.com/devgiabao/demopage",
+      "description": "Interactive frontend showcase and experimental UI sandbox.",
+      "language": "HTML",
+      "tags": ["Frontend", "UI", "Showcase"]
+    },
+    {
+      "name": "devgiabao",
+      "url": "https://github.com/devgiabao/devgiabao",
+      "description": "Animated square-grid SVG cards for my GitHub profile README.",
+      "language": "JavaScript",
+      "tags": ["SVG", "CSS", "GitHub"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "handle": "@devgiabao",
+      "url": "https://instagram.com/devgiabao",
+      "icon": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "handle": "devgiabao",
+      "url": "https://github.com/devgiabao",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "in/devgiabao",
+      "url": "https://linkedin.com/in/devgiabao",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Email",
+      "handle": "liengiabao.vn@gmail.com",
+      "url": "mailto:liengiabao.vn@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
